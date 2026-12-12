@@ -1,16 +1,30 @@
-## Hi there 👋
+### Hi, I'm Andrii Ovdiienko 👋
 
-<!--
-**m3k1xD/m3k1xD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Systems & Cybersecurity Student (SMR → ASIR)** based in **Valencia, Spain** 🇪🇸  
+Focused on **Cybersecurity**, **Linux & Network Administration**, and **Python / AI Automation**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🔧 What I Work With
+- **Systems & Networking:** Linux, Windows Server, VirtualBox, Network Services, RAID, Firewalls, Risk Analysis (MAGERIT)
+- **Code & AI Automation:** Python, Gemini API, LLM Agent Workflows, FFmpeg, Git
+- **Web & Infrastructure:** XAMPP, WordPress deployment, basic system hardening & troubleshooting
+
+#### 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0A192F?style=flat-square&logo=hackthebox&logoColor=9FEF00)
+![Google Gemini](https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+#### 🌍 Languages
+- **Spanish:** B2 (Upper-Intermediate)
+- **English:** B2 (Upper-Intermediate)
+- **Russian & Ukrainian:** Native
+
+#### 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrii%20Ovdiienko-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrii-ovdiienko-it)
+
+---
+*Open to internships (Prácticas / FCT) and junior opportunities in Cybersecurity, Systems Administration, and AI Automation.*
