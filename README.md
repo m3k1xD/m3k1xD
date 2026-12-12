@@ -18,6 +18,10 @@ Focused on **Cybersecurity**, **Linux & Network Administration**, and **Python /
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+#### 📂 Featured Repositories
+- [`cybersec-and-networks-labs`](https://github.com/m3k1xD/cybersec-and-networks-labs) — Security audit & crypto/hashing Python scripts + Linux/MAGERIT/RAID lab notes
+- [`llm-workflow-starter`](https://github.com/m3k1xD/llm-workflow-starter) — Dependency-free Python CLI & router for OpenAI, Claude, and Gemini APIs
+
 #### 🌍 Languages
 - **Spanish:** B2 (Upper-Intermediate)
 - **English:** B2 (Upper-Intermediate)
